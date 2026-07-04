@@ -1,0 +1,110 @@
+[
+  {
+    "id": 1,
+    "name": "თელიანის მარანი",
+    "region": "კახეთი",
+    "location": "თელავი",
+    "founded": 1887,
+    "hectares": 14,
+    "priceFrom": 40,
+    "visitPrice": 120,
+    "image": "images/winery3-exterior.jpg",
+    "description": "ოთხი თაობის მემკვიდრეობა ალაზნის ხეობიდან. ჩვენი ღვინო ქვევრში დგას, ზუსტად ისე, როგორც ორი საუკუნის წინ — მოთმინებით და ხელით.",
+    "gallery": ["images/teliani-interior1.jpg", "images/teliani-interior2.jpg", "images/winery6-exterior.jpg"],
+    "wines": [
+      { "name": "საფერავი 2022", "type": "წითელი · მშრალი", "price": 45, "image": "images/wine.jpg" },
+      { "name": "რქაწითელი", "type": "ქარვისფერი · მშრალი", "price": 52, "image": "images/wine-amber.jpg" },
+      { "name": "მწვანე", "type": "თეთრი · მშრალი", "price": 40, "image": "images/wine-white.jpg" }
+    ]
+  },
+  {
+    "id": 2,
+    "name": "რაჭის მარანი",
+    "region": "რაჭა",
+    "location": "ამბროლაური",
+    "founded": 1902,
+    "hectares": 9,
+    "priceFrom": 35,
+    "visitPrice": 90,
+    "image": "images/winery4-exterior.jpg",
+    "description": "მაღალმთიანი რაჭის მარანი, ცნობილი ხვანჭკარით და მშვენიერი ხედებით. სტუმრებს ვხვდებით ოჯახური სითბოთი.",
+    "gallery": ["images/racha-interior1.jpg", "images/racha-interior-2.jpg", "images/racha-interior3.jpg"],
+    "wines": [
+      { "name": "ხვანჭკარა", "type": "წითელი · ნახევრად-ტკბილი", "price": 60, "image": "images/wine-red.jpg" },
+      { "name": "ალექსანდროული", "type": "წითელი · მშრალი", "price": 55, "image": "images/wine-red.jpg" },
+      { "name": "ცოლიკოური", "type": "თეთრი · მშრალი", "price": 35, "image": "images/wine-white.jpg" }
+    ]
+  },
+  {
+    "id": 3,
+    "name": "გურჯაანის მარანი",
+    "region": "კახეთი",
+    "location": "გურჯაანი",
+    "founded": 1935,
+    "hectares": 7,
+    "priceFrom": 30,
+    "visitPrice": 80,
+    "image": "images/gurjaani.jpg",
+    "description": "პატარა მარანი გურჯაანში საფერავისა და რქაწითელის დეგუსტაციით. აქ ღვინო მსუბუქი და ხალისიანია.",
+    "gallery": ["images/gurjaani-interior1.jpg", "images/gurjaani-interior-2.jpg", "images/gurjaani-interior3.jpg"],
+    "wines": [
+      { "name": "საფერავი", "type": "წითელი · მშრალი", "price": 42, "image": "images/wine-red.jpg" },
+      { "name": "რქაწითელი", "type": "ქარვისფერი · მშრალი", "price": 38, "image": "images/wine-amber.jpg" },
+      { "name": "ცქრიალა", "type": "თეთრი · ცქრიალა", "price": 30, "image": "images/wine-white.jpg" }
+    ]
+  },
+  {
+    "id": 4,
+    "name": "კარტლი-მთების მარანი",
+    "region": "შიდა ქართლი",
+    "location": "კასპი",
+    "founded": 1918,
+    "hectares": 11,
+    "priceFrom": 30,
+    "visitPrice": 100,
+    "image": "images/winery1-exterior.jpg",
+    "description": "შიდა ქართლის მარანი ადგილობრივი ჯიშებით. სტუმრებს ვთავაზობთ სუფრას და მარნის ტურს.",
+    "gallery": ["images/interior2.jpg", "images/vineyard-detail.jpg", "images/winery2-exterior.jpg"],
+    "wines": [
+      { "name": "შავკაპიტო", "type": "წითელი · მშრალი", "price": 42, "image": "images/wine-red.jpg" },
+      { "name": "თავკვერი", "type": "ვარდისფერი", "price": 30, "image": "images/wine-rose.jpg" },
+      { "name": "ჩინური", "type": "თეთრი · მშრალი", "price": 34, "image": "images/wine-white.jpg" }
+    ]
+  },
+  {
+    "id": 5,
+    "name": "იმერული ქარავის მარანი",
+    "region": "იმერეთი",
+    "location": "ზესტაფონი",
+    "founded": 1948,
+    "hectares": 5,
+    "priceFrom": 28,
+    "visitPrice": 110,
+    "image": "images/winery5-exterior.jpg",
+    "description": "იმერული ტრადიციის მარანი მსუბუქი, ხალისიანი ღვინოებით. აქ ცოლიკოური და ოცხანური იბადება.",
+    "gallery": ["images/karavi-interior1.jpg", "images/karavi-interior2.jpg", "images/karavi-interior3.jpg"],
+    "wines": [
+      { "name": "ცოლიკოური", "type": "თეთრი · მშრალი", "price": 28, "image": "images/wine-white.jpg" },
+      { "name": "ოცხანური საფერე", "type": "წითელი · მშრალი", "price": 40, "image": "images/wine-red.jpg" },
+      { "name": "ქარვისფერი", "type": "ქარვისფერი · მშრალი", "price": 46, "image": "images/wine-amber.jpg" }
+    ]
+  },
+  {
+    "id": 6,
+    "name": "ოდის მარანი",
+    "region": "სამეგრელო",
+    "location": "მარტვილი",
+    "founded": 1890,
+    "hectares": 20,
+    "priceFrom": 35,
+    "visitPrice": 150,
+    "image": "images/oda.jpg",
+    "description": "სამეგრელოს მარანი ოჯალეშითა და ცოლიკოურით. დიდი ოჯახური მარანი, სადაც ღვინო ქვევრში მწიფდება.",
+    "gallery": ["images/oda-interior1.jpg", "images/oda-interior2.jpg", "images/oda-interior3.jpg"],
+    "wines": [
+      { "name": "ოჯალეში", "type": "წითელი · ნახევრად-ტკბილი", "price": 50, "image": "images/wine-red.jpg" },
+      { "name": "ცოლიკოური", "type": "თეთრი · მშრალი", "price": 40, "image": "images/wine-white.jpg" },
+      { "name": "როზე", "type": "ვარდისფერი", "price": 35, "image": "images/wine-rose.jpg" }
+    ]
+  }
+]

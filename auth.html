@@ -1,0 +1,198 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>პროფილი — მარანი</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">მარანი</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="auth.html" id="userPill" class="user-pill hidden"></a>
+        <a href="auth.html">პროფილი</a>
+        <a href="cart.html" id="cartLink" class="hidden">კალათა</a>
+        <a href="#" id="logoutLink" class="logout-btn hidden">გასვლა</a>
+        <a href="products.html" class="go-btn">Go Marani</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn">🌙</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <main class="container auth">
+
+    <!-- shown when logged out -->
+    <section class="auth-card" id="authCard">
+      <div class="auth-tabs">
+        <button class="auth-tab active" id="loginTab">შესვლა</button>
+        <button class="auth-tab" id="registerTab">რეგისტრაცია</button>
+      </div>
+
+      <form id="loginForm" novalidate>
+        <label for="loginRole">ვინ ხარ?</label>
+        <select id="loginRole">
+          <option>სტუმარი</option>
+          <option>მეღვინე</option>
+        </select>
+
+        <label for="loginEmail">მეილი</label>
+        <input type="email" id="loginEmail" />
+        <span class="error" id="loginEmailError"></span>
+
+        <label for="loginPassword">პაროლი</label>
+        <input type="password" id="loginPassword" />
+        <span class="error" id="loginPasswordError"></span>
+
+        <button type="submit" class="btn">შესვლა</button>
+      </form>
+
+      <form id="registerForm" class="hidden" novalidate>
+        <label for="regRole">ვინ ხარ?</label>
+        <select id="regRole">
+          <option>სტუმარი</option>
+          <option>მეღვინე</option>
+        </select>
+
+        <label for="regName">სახელი</label>
+        <input type="text" id="regName" />
+        <span class="error" id="regNameError"></span>
+
+        <label for="regEmail">მეილი</label>
+        <input type="email" id="regEmail" />
+        <span class="error" id="regEmailError"></span>
+
+        <label for="regPassword">პაროლი</label>
+        <input type="password" id="regPassword" />
+        <span class="error" id="regPasswordError"></span>
+
+        <button type="submit" class="btn">რეგისტრაცია</button>
+      </form>
+    </section>
+
+    <!-- shown when logged in -->
+    <section id="profileView" class="hidden">
+      <div class="card profile-head">
+        <div class="avatar" id="avatar">M</div>
+        <div>
+          <h1 id="profileName">mari</h1>
+          <p class="auth-sub" id="profileEmail">mari@btu.com</p>
+        </div>
+        <span class="badge-role" id="profileRole">სტუმარი</span>
+      </div>
+
+      <!-- guest layout -->
+      <div id="guestSections">
+        <div class="card profile-section">
+          <h2>კალათა</h2>
+          <div id="cartSummary"></div>
+        </div>
+
+        <div class="card profile-section">
+          <h2>ფავორიტი მარნები</h2>
+          <div id="favSummary"></div>
+        </div>
+
+        <div class="card profile-section">
+          <h2>ვიზიტის ჯავშნები</h2>
+          <div id="bookingsSummary"></div>
+        </div>
+      </div>
+
+      <!-- winemaker layout -->
+      <div id="makerSections" class="hidden">
+
+        <!-- step 1: create a marani -->
+        <div class="card profile-section" id="createMaraniCard">
+          <h2>შექმენი შენი მარანი</h2>
+          <div class="add-wine">
+            <p class="add-wine-title">ჯერ დაამატე მარანი, შემდეგ ღვინოები</p>
+            <div class="wine-form-row">
+              <input type="text" id="mName" placeholder="მარნის სახელი" />
+              <select id="mRegion">
+                <option>კახეთი</option>
+                <option>რაჭა</option>
+                <option>იმერეთი</option>
+                <option>შიდა ქართლი</option>
+                <option>სამეგრელო</option>
+              </select>
+              <input type="text" id="mLocation" placeholder="მდებარეობა" />
+              <input type="text" id="mFounded" placeholder="დაარსების წელი" />
+              <input type="text" id="mHectares" placeholder="ფართობი (ჰა)" />
+              <input type="text" id="mVisitPrice" placeholder="ვიზიტის ფასი ₾" />
+            </div>
+            <textarea id="mDesc" placeholder="აღწერა"></textarea>
+            <input type="text" id="mPhoto" placeholder="ფოტოს URL" />
+            <button class="btn outline-btn" id="createMaraniBtn">მარნის შექმნა</button>
+          </div>
+          <p class="success" id="maraniMsg"></p>
+        </div>
+
+        <!-- step 2: manage the marani -->
+        <div id="maraniDashboard" class="hidden">
+          <div class="card profile-section">
+            <h2>ჩემი მარანი</h2>
+            <div id="maraniInfo"></div>
+          </div>
+
+          <div class="card profile-section">
+            <h2>ჩემი ღვინოები</h2>
+            <div class="add-wine">
+              <p class="add-wine-title">ახალი ღვინის დამატება</p>
+              <div class="wine-form-row">
+                <input type="text" id="wName" placeholder="დასახელება" />
+                <input type="text" id="wType" placeholder="ტიპი" />
+                <input type="text" id="wGrape" placeholder="ჯიში" />
+                <input type="text" id="wYear" placeholder="2026" />
+                <input type="text" id="wPrice" placeholder="ფასი ₾" />
+              </div>
+              <textarea id="wDesc" placeholder="აღწერა"></textarea>
+              <input type="text" id="wPhoto" placeholder="ფოტოს URL" />
+              <button class="btn outline-btn" id="addWineBtn">+ დამატება</button>
+            </div>
+            <div id="myWines"></div>
+            <p class="success" id="winesSaved"></p>
+          </div>
+
+          <div class="card profile-section">
+            <h2>შემოსული ვიზიტის ჯავშნები</h2>
+            <p class="muted-text">ვიზიტის ჯავშნები ჯერ არ არის.</p>
+          </div>
+
+          <div class="card profile-section">
+            <h2>შემოსული შეკვეთები</h2>
+            <p class="muted-text">შეკვეთები ჯერ არ არის.</p>
+          </div>
+        </div>
+      </div>
+    </section>
+
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">მარანი</p>
+        <p class="footer-small">ქართული ოჯახური მარნების ციფრული ვიტრინა</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="cart.html">კალათა</a>
+      </nav>
+      <p class="footer-small">© 2026 მარანი</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/auth.js"></script>
+</body>
+</html>

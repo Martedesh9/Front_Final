@@ -1,0 +1,33 @@
+BTU — Frontend Web Development
+ფინალური პროექტი
+სულ: 40 ქულა
+
+უნდა შეიქმნას მრავალგვერდიანი, responsive ვებ-გვერდი HTML, CSS და JavaScript-ის
+გამოყენებით. პროექტი უნდა შეიცავდეს:
+  - მინ. 3 ცალ HTML გვერდს
+  - Flexbox ან/და Grid-ზე დაფუძნებულ layout-ს
+  - @media query-ების საშუალებით რესპონსიულ დიზაინს
+  - JavaScript-ით DOM-ის მანიპულაციას და ივენთ ჰენდლინგს
+  - სერვერიდან მონაცემების წამოღებას Fetch API / async-await-ის გამოყენებით
+  - ფორმას ვალიდაციით
+  - Web Storage-ის გამოყენებას (LocalStorage)
+
+ზოგადი პირობები:
+  - პროექტი წარმოდგენილი უნდა იყოს 4 ივლისამდე.
+  - ჩაბარება: GitHub repository-ის ლინკი + live demo (GitHub
+    Pages).
+  - გამოცდის დროს მექნება კითხვები პროექტის ნებისმიერ ნაწილზე.
+
+
+- გუნდში მაქსიმუმ 4 ადამიანი, მინიმუმ 1.
+
+- შეგიძლიათ ააწყოთ რაიმე საიტის კლონი, მაგალითად youtube, linkedin და ა.შ. მთავარია აკმაყოფილებდეს კრიტერიუმებს.
+
+- შეგიძლიათ რაც გაგიხარდეთ ააწყოთ, თუმცა პირობა იგივეა, რომ კრიტერიუმებს აკმაყოფილებდეს.
+
+- ან შეგიძლიათ ააწყოთ ეს პროექტი:
+
+
+API - https://raw.githubusercontent.com/lomsadze123/audiophile-ecommerce-website/refs/heads/master/public/data.json
+
+FIGMA - https://www.figma.com/design/2w091wUNv1HH9RDUmbuLut/audiophile-ecommerce-website?node-id=0-1&p=f&t=Xbp1qC1lDQNcFF72-0

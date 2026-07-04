@@ -1,0 +1,61 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>ჩემი ჯავშნები — მარანი</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">მარანი</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="auth.html" id="userPill" class="user-pill hidden"></a>
+        <a href="auth.html">პროფილი</a>
+        <a href="cart.html" id="cartLink" class="hidden">კალათა</a>
+        <a href="#" id="logoutLink" class="logout-btn hidden">გასვლა</a>
+        <a href="products.html" class="go-btn">Go Marani</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn">🌙</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <section class="page-head">
+    <div class="container">
+      <h1>კალათა</h1>
+    </div>
+  </section>
+
+  <main class="container">
+    <div id="cartItems">
+      <p class="loading">იტვირთება...</p>
+    </div>
+  </main>
+
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">მარანი</p>
+        <p class="footer-small">ქართული ოჯახური მარნების ციფრული ვიტრინა</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="auth.html">პროფილი</a>
+      </nav>
+      <p class="footer-small">© 2026 მარანი</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/cart.js"></script>
+</body>
+</html>

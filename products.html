@@ -1,0 +1,88 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>მარნები — მარანი</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">მარანი</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="auth.html" id="userPill" class="user-pill hidden"></a>
+        <a href="auth.html">პროფილი</a>
+        <a href="cart.html" id="cartLink" class="hidden">კალათა</a>
+        <a href="#" id="logoutLink" class="logout-btn hidden">გასვლა</a>
+        <a href="products.html" class="go-btn">Go Marani</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn">🌙</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Page title -->
+  <section class="page-head">
+    <div class="container">
+      <h1>ჩვენი მეღვინეები</h1>
+      <p>მოძებნე, გაფილტრე რეგიონის მიხედვით და ეწვიე</p>
+    </div>
+  </section>
+
+  <main class="container">
+
+    <div class="toolbar">
+      <input type="text" id="search" placeholder="ძებნა მარნის სახელით..." />
+      <select id="sort">
+        <option value="default">სორტირება</option>
+        <option value="price-asc">ფასი: დაბლიდან მაღლა</option>
+        <option value="price-desc">ფასი: მაღლიდან დაბლა</option>
+        <option value="name">სახელი (ა-ჰ)</option>
+      </select>
+      <label class="fav-check">
+        <input type="checkbox" id="favOnly" /> მხოლოდ ფავორიტები ♥
+      </label>
+    </div>
+
+    <div class="filters" id="filters">
+      <button class="filter-btn active" data-region="all">ყველა</button>
+      <button class="filter-btn" data-region="კახეთი">კახეთი</button>
+      <button class="filter-btn" data-region="რაჭა">რაჭა</button>
+      <button class="filter-btn" data-region="იმერეთი">იმერეთი</button>
+      <button class="filter-btn" data-region="შიდა ქართლი">შიდა ქართლი</button>
+      <button class="filter-btn" data-region="სამეგრელო">სამეგრელო</button>
+    </div>
+
+    <div class="products-grid" id="productsGrid">
+      <p class="loading">იტვირთება...</p>
+    </div>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">მარანი</p>
+        <p class="footer-small">ქართული ოჯახური მარნების ციფრული ვიტრინა</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მარნები</a>
+        <a href="cart.html">ჯავშანი</a>
+      </nav>
+      <p class="footer-small">© 2026 მარანი</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/products.js"></script>
+</body>
+</html>

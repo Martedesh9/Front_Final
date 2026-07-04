@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="ka">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>მარანი — ქართული ოჯახური მარნები</title>
+  <link rel="stylesheet" href="css/style.css" />
+</head>
+<body>
+
+  <!-- Header / navigation -->
+  <header class="header">
+    <div class="container header-inner">
+      <a href="index.html" class="logo">მარანი</a>
+      <nav class="nav" id="nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მეღვინეები</a>
+        <a href="auth.html" id="userPill" class="user-pill hidden"></a>
+        <a href="auth.html">პროფილი</a>
+        <a href="cart.html" id="cartLink" class="hidden">კალათა</a>
+        <a href="#" id="logoutLink" class="logout-btn hidden">გასვლა</a>
+        <a href="products.html" class="go-btn">Go Marani</a>
+      </nav>
+      <div class="header-actions">
+        <button class="theme-btn" id="themeBtn">🌙</button>
+        <button class="menu-btn" id="menuBtn">☰</button>
+      </div>
+    </div>
+  </header>
+
+  <!-- Main content -->
+  <main>
+
+    <!-- Hero section -->
+    <section class="hero">
+      <div class="container hero-inner">
+        <div class="hero-text">
+          <p class="hero-small">ქართული ოჯახური მარნები</p>
+          <h1>აღმოაჩინე მცირე მეღვინეები და ეწვიე მათ</h1>
+          <p class="hero-desc">
+            ერთ სივრცეში შეკრებილი საქართველოს ოჯახური მარნები.
+            აირჩიე, დაჯავშნე ვიზიტი და დააგემოვნე ნამდვილი ქართული ღვინო.
+          </p>
+          <a href="products.html" class="btn">მარნების ნახვა</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- How it works -->
+    <section class="steps container">
+      <h2 class="section-title">როგორ მუშაობს</h2>
+      <div class="steps-grid">
+        <div class="step-card">
+          <div class="step-num">1</div>
+          <h3>აღმოაჩინე</h3>
+          <p>დაათვალიერე მარნები რეგიონების მიხედვით და აირჩიე შენთვის საინტერესო.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">2</div>
+          <h3>დაჯავშნე</h3>
+          <p>დაამატე ვიზიტი ჯავშანში ერთი დაწკაპუნებით.</p>
+        </div>
+        <div class="step-card">
+          <div class="step-num">3</div>
+          <h3>ეწვიე</h3>
+          <p>შეავსე ფორმა და ეწვიე მარანს დეგუსტაციისთვის.</p>
+        </div>
+      </div>
+    </section>
+
+    <section class="featured container">
+      <h2 class="section-title">გამორჩეული მარნები</h2>
+      <div class="products-grid" id="featuredGrid">
+        <p class="loading">იტვირთება...</p>
+      </div>
+    </section>
+
+    <!-- CTA -->
+    <section class="cta">
+      <div class="container">
+        <h2>ხარ მეღვინე?</h2>
+        <p>წარადგინე შენი ოჯახური მარანი და მიიღე სტუმრები მთელი საქართველოდან.</p>
+        <a href="auth.html" class="btn btn-light">დაამატე შენი მარანი</a>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- Footer -->
+  <footer class="footer">
+    <div class="container footer-inner">
+      <div>
+        <p class="logo">მარანი</p>
+        <p class="footer-small">ქართული ოჯახური მარნების ციფრული ვიტრინა</p>
+      </div>
+      <nav class="footer-nav">
+        <a href="index.html">მთავარი</a>
+        <a href="products.html">მარნები</a>
+        <a href="cart.html">ჯავშანი</a>
+      </nav>
+      <p class="footer-small">© 2026 მარანი</p>
+    </div>
+  </footer>
+
+  <script src="js/main.js"></script>
+  <script src="js/home.js"></script>
+</body>
+</html>
